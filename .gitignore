@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.DS_Store
+*.log
+# 仿真中间大文件与成片素材不入库
+*.mp4
+processor*/
+archive_*/
+constant/polyMesh/
